@@ -1,0 +1,27 @@
+{
+  "frontend": {
+    "framework": "React.js",
+    "styling": "Tailwind CSS",
+    "routing": "React Router",
+    "httpClient": "Axios",
+    "maps": "Google Maps JavaScript API"
+  },
+  "backend": {
+    "runtime": "Node.js",
+    "framework": "Express.js",
+    "realtime": "Socket.IO"
+  },
+  "database": {
+    "type": "MongoDB",
+    "orm": "Mongoose"
+  },
+  "authentication": {
+    "method": "JWT",
+    "passwordHashing": "bcrypt"
+  },
+  "deployment": {
+    "frontend": "Vercel",
+    "backend": "Render",
+    "database": "MongoDB Atlas"
+  }
+}
